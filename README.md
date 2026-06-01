@@ -1,2 +1,2 @@
-# Ballistic-Missile-Defense-Simulations
+# BallisticMissileDefenseSimulations
 Simulation code and research paper I wrote regarding ballistic missile defense.
