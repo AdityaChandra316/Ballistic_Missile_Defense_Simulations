@@ -1,55 +1,57 @@
-# Launch Position Angle and Velocity-to-Be-Gained
+# ABM Launch Position Angle and Velocity-to-Be-Gained Analysis
 
-A computational physics study of the relationship between launch geometry and velocity-to-be-gained (V<sub>TBG</sub>) in a simulated anti-ballistic missile (ABM) interception scenario.
+A computational physics research project investigating how the launch position angle of an anti-ballistic missile (ABM) affects the magnitude of its estimated velocity to be gained in a simulated intercontinental ballistic missile (ICBM) interception scenario.
 
 **Author:** Aditya Chandra  
-**Date:** May 2025  
-
-## Abstract
-
-This research investigates how the launch position angle of an anti-ballistic missile relates to the magnitude of its velocity-to-be-gained in a theoretical interception scenario involving an intercontinental ballistic missile (ICBM).
-
-The investigation uses a three-dimensional physics simulation of a rotating, spherical Earth and numerical analysis of simulated trajectories. Repeated calculations are used to evaluate variability and test the proposed relationship between launch geometry and velocity requirements.
-
-The paper reports a strong negative correlation between the cosine of the launch position angle and the calculated velocity-to-be-gained magnitude. The results support the proposed trend within the simulated scenario, while also identifying deviations and limitations of the numerical model.
+**Research paper:** May 2025
 
 ## Research Question
 
 > How does the launch position angle of an anti-ballistic missile (ABM) affect the magnitude of its velocity to be gained so that it can intercept an intercontinental ballistic missile (ICBM)?
 
-## Research Overview
+The study examines the relationship between initial geometry and the velocity-to-be-gained (V_TBG) metric using a three-dimensional physics simulation of a rotating Earth.
 
-The study brings together concepts from:
+## Methodology
 
-- Classical mechanics and three-dimensional motion
-- Gravitational dynamics and rotating reference frames
-- Numerical integration (leapfrog method) and mathematical optimisation
-- Statistical analysis and uncertainty quantification
+The research combines computational physics, numerical optimization, and statistical analysis. The paper describes:
 
-The computational investigation compares results across different launch position angles while keeping other scenario variables controlled. The paper presents raw and processed data, graphs, sample calculations, and an evaluation of the model.
+- A three-dimensional model of a spherical, rotating Earth and gravitational motion.
+- Numerical integration and optimization techniques for trajectory analysis.
+- A controlled simulation experiment with 11 launch angle conditions and 10 trials per condition.
+- Statistical analysis of the simulated results using means, standard deviations, uncertainty estimates, and correlation.
 
 ## Key Findings
 
-- The simulation produced a strong negative correlation between the cosine of the launch position angle and velocity-to-be-gained magnitude (reported correlation coefficient: **−0.9671**).
-- Repeated numerical estimates showed variability, which was evaluated using standard deviation and percentage uncertainty.
-- Some results departed from the predicted trend, highlighting limitations of the optimisation model.
-- The findings are specific to the assumptions and conditions of the simulation and do not establish real-world interception performance.
+The study reports a strong negative correlation between the cosine of the launch position angle and the estimated magnitude of the velocity to be gained, with a correlation coefficient of **r = -0.9671**.
+
+The findings support the hypothesized relationship within the conditions of the simulation. However, deviations from the fitted trend and limitations in the numerical model mean that the results should not be interpreted as proof of real-world interception performance.
+
+## Research Paper
+
+The complete paper contains the theoretical background, methodology, raw and processed data, graphs, discussion, evaluation, and references.
+
+[Read the full research paper (PDF)](./Paper.pdf)
 
 ## Limitations
 
-The paper identifies several limitations that should be considered when interpreting its results:
+- The simulation uses an idealized physical model and point-particle representations.
+- The investigation is based on a single simulated target trajectory.
+- Random sampling introduces variability into the computed results.
+- The numerical optimization does not produce equally reliable estimates across all tested conditions.
 
-- The analysis uses a simplified, simulated representation of Earth and motion.
-- The experiment considers a single reference trajectory, limiting generalisability.
-- The numerical method does not consistently produce an exact interception solution in all tested cases.
-- A point-particle representation does not capture the full rotational dynamics of a physical vehicle.
+This project is a simulation-based academic investigation, not a validated operational guidance system.
 
 ## Citation
 
-If you reference this research, please cite the original paper:
+If you reference this research, please cite:
 
-> Chandra, A. (2025, May). *How does the launch position angle of an anti-ballistic missile (ABM) affect the magnitude of its velocity to be gained so that it can intercept an intercontinental ballistic missile (ICBM)?*
+> Chandra, A. (2025). *How does the launch position angle of an anti-ballistic missile (ABM) affect the magnitude of its velocity to be gained so that it can intercept an intercontinental ballistic missile (ICBM)?*
 
-## Scope
-
-This project documents an academic, simulation-based investigation. Its conclusions should be interpreted within the limitations described in the paper.
+```bibtex
+@misc{chandra2025abm,
+  author = {Chandra, Aditya},
+  title  = {How Does the Launch Position Angle of an Anti-Ballistic Missile (ABM) Affect the Magnitude of Its Velocity to Be Gained So That It Can Intercept an Intercontinental Ballistic Missile (ICBM)?},
+  year   = {2025},
+  month  = {May}
+}
+```
