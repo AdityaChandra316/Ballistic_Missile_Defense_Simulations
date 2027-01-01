@@ -4,7 +4,6 @@ A computational physics study of the relationship between launch geometry and ve
 
 **Author:** Aditya Chandra  
 **Date:** May 2025  
-**Paper:** [Read the full research paper](Paper%281%29.pdf)
 
 ## Abstract
 
